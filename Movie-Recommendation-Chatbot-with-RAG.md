@@ -3,7 +3,7 @@
 wiki page of the [ChatBot Agentic RAG Repository](https://github.com/Jalagarto/movie_recommendation_simple_rag)
 
 ### Introduction:
-I have developed the software it as a production-ready package. All dependencies are added to pyproject.toml. I have also dockerized it for portability. Unit tests & github actions CI pipeline have also been 
+I have developed the software as a production-ready package. All dependencies are added to pyproject.toml. I have also dockerized it for portability. Unit tests & github actions CI pipeline have also been 
 implemented. This will improve robustness and speed up future improvements to be deployed.
 
 The code has been written as clean, modular, maintainable and well-documented as possible. Finally
