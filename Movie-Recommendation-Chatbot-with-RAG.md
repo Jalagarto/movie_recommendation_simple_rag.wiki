@@ -16,9 +16,9 @@ Develop a Movie Recommendation Chatbot using Retrieval-Augmented Generation (RAG
 ### Approach:
 
     Two specialized agents:
-        Agent 1: Current Trending Movies
-        Agent 2: Netflix Movies and Shows
-    Query Routing: Routes queries to the appropriate agent based on content classification.
+        Agent 1: Current Trending Movies, using GPT for finding the best match
+        Agent 2: Netflix Movies and Shows, using NLP to filter netflix data before asking for a recommendation to GPT
+    Query Routing: Simple routing to the appropriate agent based on query content.
     RAG: Combines a retriever and generator for accurate, context-aware responses.
 
 ### Technologies:
