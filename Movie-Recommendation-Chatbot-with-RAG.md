@@ -38,7 +38,7 @@ Develop a Movie Recommendation Chatbot using Retrieval-Augmented Generation (RAG
 The project demonstrates how RAG can improve chatbot performance, offering precise and dynamic movie recommendations.
 
 
-## TODOes:
+### TODOes:
 Due to the lack of time the scope has been limited to make the code production-ready, but
 several improvements Should still be done in next iterations:
 1. Fine-tune the routing mechanism for high accuracy in classifying queries.
