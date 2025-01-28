@@ -9,6 +9,15 @@ best practices have been kept in mind.
 
 For instructions on how to run the code end to end (including tests, see README.md)
 
+#### Basic Workflow
+
+```mermaid
+graph LR
+    A[Streamlit] --> B{Router}
+    B --> |Agent 1| C[Trending movies]
+    B --> |Agent 2| D[Netflix]
+```
+
 
 ### Objective:
 Develop a Movie Recommendation Chatbot using Retrieval-Augmented Generation (RAG) to provide personalized recommendations for Trending Movies and Netflix Movies and Shows.
