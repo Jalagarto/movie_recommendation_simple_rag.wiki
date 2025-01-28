@@ -56,3 +56,10 @@ Use both quantitative and qualitative approaches:
     4. Use metrics such as Precision@K, Mean Reciprocal Rank (MRR), and response latency to measure system effectiveness.
     5. Incorporate stress tests for scaling and performance under high query loads.
 
+
+## Appendix I: Processes
+
+![image](https://github.com/user-attachments/assets/428672f9-f371-427d-babe-9488201da55a)
+
+
+![image](https://github.com/user-attachments/assets/9e87fafd-6a0a-4250-9192-1c421c79832b)
