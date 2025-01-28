@@ -1,0 +1,58 @@
+## Introduction:
+Due to time constrains, the project has been developed as a prototype. Nevertheless I have 
+built it as a production-ready package. We have added all dependencies to pyproject.toml 
+and dockerized it for portability. Unit tests & github actions CI pipeline have also been 
+implementedwhich. This will improve robustness and speed up future improvements to be deployed.
+
+The code has been written as clean, modular, maintainable and well-documented as possible. Finally
+best practices have been kept in mind.
+
+For instructions on how to run the code end to end (including tests, see README.md)
+
+
+## Objective:
+Develop a Movie Recommendation Chatbot using Retrieval-Augmented Generation (RAG) to provide personalized recommendations for Trending Movies and Netflix Movies and Shows.
+
+Approach:
+
+    Two specialized agents:
+        Agent 1: Current Trending Movies
+        Agent 2: Netflix Movies and Shows
+    Query Routing: Routes queries to the appropriate agent based on content classification.
+    RAG: Combines a retriever and generator for accurate, context-aware responses.
+
+Technologies:
+
+    Streamlit: Frontend interface.
+    OpenAI GPT: For generating responses via RAG.
+    Requests & APIs: For retrieving movie data.
+    Poetry: For dependency management.
+    Github Actions: For CI pipeline and integrated Unit Tests
+    Docker: for portability
+
+Challenges:
+
+    Query Classification: Ensured accurate routing through keyword-based matching and NLP.
+
+Conclusion:
+The project demonstrates how RAG can improve chatbot performance, offering precise and dynamic movie recommendations.
+
+
+## TODOes:
+Due to the lack of time the scope has been limited to make the code production-ready, but
+several improvements Should still be done in next iterations:
+1. Fine-tune the routing mechanism for high accuracy in classifying queries.
+2. Add fallback/error handling for cases where:
+    1. External APIs are unavailable.
+    2. Queries fall outside the agents' expertise.
+    3. Evaluation of retrieval performance vs production performance (make code faster and more scalable)
+
+### Evaluation Plan
+Use both quantitative and qualitative approaches:
+
+    1. Simulated Tests: Create a dataset of queries (e.g., "What’s trending now?", "What’s good on Netflix?") and evaluate accuracy, precision, and latency.
+    2. User Testing: Get feedback from test users to assess conversational quality and UX.
+    3. Stress Testing: Test the system under high query loads to measure robustness.
+    4. Use metrics such as Precision@K, Mean Reciprocal Rank (MRR), and response latency to measure system effectiveness.
+    5. Incorporate stress tests for scaling and performance under high query loads.
+
