@@ -1,13 +1,15 @@
+# Movie Recommentation Chatbot with RAG
+
+wiki page of the [ChatBot Agentic RAG Repository](https://github.com/Jalagarto/movie_recommendation_simple_rag)
+
 ### Introduction:
-Due to time constrains, the project has been developed as a prototype. Nevertheless I have 
-built it as a production-ready package. We have added all dependencies to pyproject.toml 
-and dockerized it for portability. Unit tests & github actions CI pipeline have also been 
-implementedwhich. This will improve robustness and speed up future improvements to be deployed.
+I have developed the software it as a production-ready package. All dependencies are added to pyproject.toml. I have also dockerized it for portability. Unit tests & github actions CI pipeline have also been 
+implemented. This will improve robustness and speed up future improvements to be deployed.
 
 The code has been written as clean, modular, maintainable and well-documented as possible. Finally
-best practices have been kept in mind.
+best coding practices as type hint and code formatting following PEP standards have been kept in mind.
 
-For instructions on how to run the code end to end (including tests, see README.md)
+For instructions on how to run the code end2end (including tests) see the README.md
 
 #### Basic Workflow
 
