@@ -1,4 +1,4 @@
-## Introduction:
+### Introduction:
 Due to time constrains, the project has been developed as a prototype. Nevertheless I have 
 built it as a production-ready package. We have added all dependencies to pyproject.toml 
 and dockerized it for portability. Unit tests & github actions CI pipeline have also been 
@@ -10,10 +10,10 @@ best practices have been kept in mind.
 For instructions on how to run the code end to end (including tests, see README.md)
 
 
-## Objective:
+### Objective:
 Develop a Movie Recommendation Chatbot using Retrieval-Augmented Generation (RAG) to provide personalized recommendations for Trending Movies and Netflix Movies and Shows.
 
-Approach:
+### Approach:
 
     Two specialized agents:
         Agent 1: Current Trending Movies
@@ -21,7 +21,7 @@ Approach:
     Query Routing: Routes queries to the appropriate agent based on content classification.
     RAG: Combines a retriever and generator for accurate, context-aware responses.
 
-Technologies:
+### Technologies:
 
     Streamlit: Frontend interface.
     OpenAI GPT: For generating responses via RAG.
@@ -30,11 +30,11 @@ Technologies:
     Github Actions: For CI pipeline and integrated Unit Tests
     Docker: for portability
 
-Challenges:
+### Challenges:
 
     Query Classification: Ensured accurate routing through keyword-based matching and NLP.
 
-Conclusion:
+### Conclusion:
 The project demonstrates how RAG can improve chatbot performance, offering precise and dynamic movie recommendations.
 
 
