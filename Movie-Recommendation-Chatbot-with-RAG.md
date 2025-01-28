@@ -61,5 +61,13 @@ Use both quantitative and qualitative approaches:
 
 ![image](https://github.com/user-attachments/assets/428672f9-f371-427d-babe-9488201da55a)
 
-
 ![image](https://github.com/user-attachments/assets/9e87fafd-6a0a-4250-9192-1c421c79832b)
+
+![image](https://github.com/user-attachments/assets/62e255da-e0bd-4173-a831-7a5da5c6836d)
+
+![image](https://github.com/user-attachments/assets/2d54daaa-54cd-430d-9de1-c3f5772c0754)
+
+![image](https://github.com/user-attachments/assets/6793a628-b492-4174-8698-57f55c7e1773)
+
+
+
